@@ -58,3 +58,10 @@ function verifyIdToken_(token) {
   if (ttl > 5) cache.put(key, JSON.stringify(ok), ttl);
   return ok;
 }
+
+/** Run once from the editor after deploying: it makes Google ask for the "connect to an external service" permission
+    that checking sign-ins needs. */
+function authorize() {
+  UrlFetchApp.fetch('https://oauth2.googleapis.com/tokeninfo?id_token=check', { muteHttpExceptions: true });
+  return 'Permissions OK';
+}
