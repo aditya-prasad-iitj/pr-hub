@@ -1,0 +1,11 @@
+{
+  "name": "prometeo-pr-hub",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/core/*.test.js tests/server/*.test.js",
+    "bundle": "node tools/bundle.js",
+    "ui": "node tests/ui/shoot.js",
+    "load": "node tests/load/load.test.js"
+  }
+}
